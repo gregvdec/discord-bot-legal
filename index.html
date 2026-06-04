@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>BOT DISCORD : No Bitches</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  overflow-x: hidden;
+  background: black;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* FUMÉE */
+.smoke {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 60%);
+  animation: drift 12s infinite linear;
+  filter: blur(40px);
+  opacity: 0.4;
+}
+
+@keyframes drift {
+  0% { transform: translate(0,0) scale(1); }
+  50% { transform: translate(-10%, -10%) scale(1.2); }
+  100% { transform: translate(0,0) scale(1); }
+}
+
+/* CONTENU */
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: auto;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 28px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+p {
+  font-size: 14px;
+  opacity: 0.8;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.glow {
+  color: #fff;
+  text-shadow:
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #fff,
+    0 0 40px #888;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="smoke"></div>
+
+<div class="container">
+
+  <h1 class="glow">BOT DISCORD : No Bitches</h1>
+
+  <h1>Conditions d’utilisation</h1>
+  <p>
+    Ce bot est utilisé uniquement sur un serveur privé.  
+    Aucune exploitation commerciale.  
+    Accès réservé au propriétaire et administrateurs.
+  </p>
+
+  <h1>Politique de confidentialité</h1>
+  <p>
+    Aucune donnée personnelle n’est stockée.  
+    Les messages sont uniquement traités pour répondre aux commandes du bot.  
+    Rien n’est vendu ou partagé.
+  </p>
+
+</div>
+
+</body>
+</html>
